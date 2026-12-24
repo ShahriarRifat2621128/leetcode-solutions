@@ -8,11 +8,19 @@
 #include <stdlib.h>
 
 int* twoSum(int* nums, int numsSize, int target, int* returnSize) {
-    // TODO: write your solution here
     *returnSize = 2;
     int* ans = malloc(2 * sizeof(int));
-    ans[0] = 0;
-    ans[1] = 1;
+    for (int i = 0; i < numsSize; i++) {
+        for (int j = i + 1; j < numsSize; j++) {
+            if (nums[i] + nums[j] == target) {
+                ans[0] = i;
+                ans[1] = j;
+                return ans;
+            }
+        }
+    }
+    ans[0] = -1;
+    ans[1] = -1;
     return ans;
 }
 
