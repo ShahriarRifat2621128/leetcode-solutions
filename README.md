@@ -12,3 +12,11 @@ Goal: 1 problem every day.
 
 
 
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0009-palindrome-number) |
+<!---LeetCode Topics End-->
