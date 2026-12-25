@@ -19,9 +19,11 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0013-roman-to-integer) |
 ## String
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0020-valid-parentheses) |
 ## Stack
 |  |
@@ -31,4 +33,8 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0020-valid-parentheses) |
+## Hash Table
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
