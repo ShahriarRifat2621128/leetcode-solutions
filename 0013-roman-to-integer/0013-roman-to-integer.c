@@ -1,0 +1,1 @@
+int romanToInt(char* s){int v[256]={0};v['I']=1;v['V']=5;v['X']=10;v['L']=50;v['C']=100;v['D']=500;v['M']=1000;int ans=0;for(int i=0;s[i];i++){int cur=v[(unsigned char)s[i]];int nxt=s[i+1]?v[(unsigned char)s[i+1]]:0;ans+=cur<nxt?-cur:cur;}return ans;}
