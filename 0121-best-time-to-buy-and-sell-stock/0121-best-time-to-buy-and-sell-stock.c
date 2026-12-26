@@ -1,0 +1,1 @@
+int maxProfit(int* prices, int pricesSize) { int mn=prices[0], best=0; for(int i=1;i<pricesSize;i++){ if(prices[i]<mn) mn=prices[i]; else if(prices[i]-mn>best) best=prices[i]-mn; } return best; }
