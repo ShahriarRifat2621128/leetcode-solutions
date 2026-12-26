@@ -20,6 +20,7 @@ Goal: 1 problem every day.
 | ------- |
 | [0009-palindrome-number](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0013-roman-to-integer) |
+| [0070-climbing-stairs](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0412-fizz-buzz](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0412-fizz-buzz) |
 ## String
 |  |
@@ -68,6 +69,7 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Binary Search
 |  |
@@ -89,4 +91,8 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0053-maximum-subarray) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
