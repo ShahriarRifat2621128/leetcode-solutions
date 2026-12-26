@@ -55,6 +55,7 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0136-single-number](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0704-binary-search](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0704-binary-search) |
 ## Sorting
@@ -78,4 +79,8 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0412-fizz-buzz) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
