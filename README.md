@@ -25,6 +25,7 @@ Goal: 1 problem every day.
 | ------- |
 | [0013-roman-to-integer](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0020-valid-parentheses) |
+| [0242-valid-anagram](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0242-valid-anagram) |
 ## Stack
 |  |
 | ------- |
@@ -38,6 +39,7 @@ Goal: 1 problem every day.
 | ------- |
 | [0013-roman-to-integer](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0217-contains-duplicate](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0242-valid-anagram) |
 ## Linked List
 |  |
 | ------- |
@@ -54,4 +56,5 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
