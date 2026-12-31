@@ -37,6 +37,7 @@ Goal: 1 problem every day.
 | ------- |
 | [0013-roman-to-integer](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0020-valid-parentheses) |
+| [0151-reverse-words-in-a-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0242-valid-anagram](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0345-reverse-vowels-of-a-string) |
@@ -98,6 +99,7 @@ Goal: 1 problem every day.
 ## Two Pointers
 |  |
 | ------- |
+| [0151-reverse-words-in-a-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [1768-merge-strings-alternately](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1768-merge-strings-alternately) |
