@@ -91,6 +91,7 @@ Goal: 1 problem every day.
 | [0053-maximum-subarray](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0136-single-number) |
+| [0162-find-peak-element](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0217-contains-duplicate](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0283-move-zeroes) |
@@ -128,6 +129,7 @@ Goal: 1 problem every day.
 ## Binary Search
 |  |
 | ------- |
+| [0162-find-peak-element](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0374-guess-number-higher-or-lower](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
