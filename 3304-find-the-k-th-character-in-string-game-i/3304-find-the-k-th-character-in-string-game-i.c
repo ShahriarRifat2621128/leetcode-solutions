@@ -1,0 +1,1 @@
+char kthCharacter(int k){int c=0;k--;while(k){c+=k&1;k>>=1;}return 'a'+c;}
