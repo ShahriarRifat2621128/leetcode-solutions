@@ -1,0 +1,1 @@
+int differenceOfSums(int n,int m){int s=0;for(int i=1;i<=n;i++)s+=i%m?i:-i;return s;}
