@@ -1,0 +1,1 @@
+int scoreOfString(char*s){int a=0;for(int i=1;s[i];i++)a+=abs(s[i]-s[i-1]);return a;}
