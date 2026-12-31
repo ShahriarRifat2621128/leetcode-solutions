@@ -39,6 +39,7 @@ Goal: 1 problem every day.
 | [0020-valid-parentheses](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0412-fizz-buzz](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1768-merge-strings-alternately) |
@@ -98,6 +99,7 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0344-reverse-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0344-reverse-string) |
+| [0345-reverse-vowels-of-a-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [1768-merge-strings-alternately](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1768-merge-strings-alternately) |
 ## Simulation
 |  |
