@@ -76,6 +76,7 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0021-merge-two-sorted-lists) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Recursion
 |  |
 | ------- |
@@ -137,6 +138,7 @@ Goal: 1 problem every day.
 | [0443-string-compression](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0443-string-compression) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1768-merge-strings-alternately) |
+| [2095-delete-the-middle-node-of-a-linked-list](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Simulation
 |  |
 | ------- |
