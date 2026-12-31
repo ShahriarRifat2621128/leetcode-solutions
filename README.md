@@ -29,6 +29,7 @@ Goal: 1 problem every day.
 | [2769-find-the-maximum-achievable-number](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2769-find-the-maximum-achievable-number) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3099-harshad-number](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/3099-harshad-number) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/3370-smallest-number-with-all-set-bits) |
 ## String
 |  |
@@ -63,6 +64,7 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0021-merge-two-sorted-lists) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Array
 |  |
 | ------- |
@@ -95,10 +97,12 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0412-fizz-buzz) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0136-single-number](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0136-single-number) |
+| [3304-find-the-k-th-character-in-string-game-i](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3370-smallest-number-with-all-set-bits](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/3370-smallest-number-with-all-set-bits) |
 ## Divide and Conquer
 |  |
