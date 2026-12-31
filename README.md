@@ -49,11 +49,13 @@ Goal: 1 problem every day.
 | [1657-determine-if-two-strings-are-close](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1768-merge-strings-alternately](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1768-merge-strings-alternately) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2390-removing-stars-from-a-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2390-removing-stars-from-a-string) |
 | [3110-score-of-a-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/3110-score-of-a-string) |
 ## Stack
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0020-valid-parentheses) |
+| [2390-removing-stars-from-a-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2390-removing-stars-from-a-string) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -137,6 +139,7 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0412-fizz-buzz) |
+| [2390-removing-stars-from-a-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2390-removing-stars-from-a-string) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Bit Manipulation
 |  |
