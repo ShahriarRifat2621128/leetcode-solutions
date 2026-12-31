@@ -26,6 +26,7 @@ Goal: 1 problem every day.
 | [2413-smallest-even-multiple](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2469-convert-the-temperature) |
 | [2652-sum-multiples](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2652-sum-multiples) |
+| [2769-find-the-maximum-achievable-number](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2769-find-the-maximum-achievable-number) |
 ## String
 |  |
 | ------- |
