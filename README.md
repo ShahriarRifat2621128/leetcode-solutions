@@ -37,6 +37,7 @@ Goal: 1 problem every day.
 | [0344-reverse-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
+| [3110-score-of-a-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/3110-score-of-a-string) |
 ## Stack
 |  |
 | ------- |
