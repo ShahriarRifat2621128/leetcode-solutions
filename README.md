@@ -22,6 +22,7 @@ Goal: 1 problem every day.
 | [0013-roman-to-integer](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0412-fizz-buzz](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0412-fizz-buzz) |
+| [2235-add-two-integers](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2235-add-two-integers) |
 ## String
 |  |
 | ------- |
