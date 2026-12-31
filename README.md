@@ -22,6 +22,7 @@ Goal: 1 problem every day.
 | [0013-roman-to-integer](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0412-fizz-buzz](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0412-fizz-buzz) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [2235-add-two-integers](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2413-smallest-even-multiple) |
 | [2469-convert-the-temperature](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2469-convert-the-temperature) |
@@ -39,6 +40,7 @@ Goal: 1 problem every day.
 | [0242-valid-anagram](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0412-fizz-buzz) |
+| [1071-greatest-common-divisor-of-strings](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [1768-merge-strings-alternately](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1768-merge-strings-alternately) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3110-score-of-a-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/3110-score-of-a-string) |
@@ -171,4 +173,12 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [2413-smallest-even-multiple](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2413-smallest-even-multiple) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1071-greatest-common-divisor-of-strings](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 <!---LeetCode Topics End-->
