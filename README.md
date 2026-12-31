@@ -56,6 +56,7 @@ Goal: 1 problem every day.
 | ------- |
 | [0020-valid-parentheses](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0735-asteroid-collision](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0735-asteroid-collision) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2390-removing-stars-from-a-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2390-removing-stars-from-a-string) |
 ## Bracket Sequences
 |  |
@@ -77,6 +78,7 @@ Goal: 1 problem every day.
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0021-merge-two-sorted-lists) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Recursion
 |  |
 | ------- |
@@ -139,6 +141,7 @@ Goal: 1 problem every day.
 | [1679-max-number-of-k-sum-pairs](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1768-merge-strings-alternately) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
+| [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Simulation
 |  |
 | ------- |
