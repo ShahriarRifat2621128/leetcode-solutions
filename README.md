@@ -128,6 +128,7 @@ Goal: 1 problem every day.
 ## Binary Search
 |  |
 | ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 ## Two Pointers
@@ -305,4 +306,8 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [2462-total-cost-to-hire-k-workers](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2462-total-cost-to-hire-k-workers) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
