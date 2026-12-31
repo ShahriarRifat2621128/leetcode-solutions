@@ -79,6 +79,7 @@ Goal: 1 problem every day.
 | [0136-single-number](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0136-single-number) |
 | [0217-contains-duplicate](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
+| [0283-move-zeroes](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0334-increasing-triplet-subsequence](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0605-can-place-flowers) |
 | [0704-binary-search](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0704-binary-search) |
@@ -103,6 +104,7 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0151-reverse-words-in-a-string) |
+| [0283-move-zeroes](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0443-string-compression](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0443-string-compression) |
