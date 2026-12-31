@@ -1,0 +1,1 @@
+double* convertTemperature(double c,int* returnSize){double*a=malloc(2*sizeof(double));a[0]=c+273.15;a[1]=c*1.8+32;*returnSize=2;return a;}
