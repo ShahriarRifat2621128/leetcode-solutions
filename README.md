@@ -109,6 +109,7 @@ Goal: 1 problem every day.
 | [1732-find-the-highest-altitude](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1732-find-the-highest-altitude) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2462-total-cost-to-hire-k-workers](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2462-total-cost-to-hire-k-workers) |
 ## Sorting
 |  |
 | ------- |
@@ -143,12 +144,14 @@ Goal: 1 problem every day.
 | [1768-merge-strings-alternately](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1768-merge-strings-alternately) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
+| [2462-total-cost-to-hire-k-workers](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2462-total-cost-to-hire-k-workers) |
 ## Simulation
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [0735-asteroid-collision](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0735-asteroid-collision) |
 | [2390-removing-stars-from-a-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2390-removing-stars-from-a-string) |
+| [2462-total-cost-to-hire-k-workers](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2462-total-cost-to-hire-k-workers) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Bit Manipulation
 |  |
@@ -298,4 +301,8 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0994-rotting-oranges](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0994-rotting-oranges) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [2462-total-cost-to-hire-k-workers](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2462-total-cost-to-hire-k-workers) |
 <!---LeetCode Topics End-->
