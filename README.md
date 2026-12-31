@@ -100,6 +100,7 @@ Goal: 1 problem every day.
 | [0704-binary-search](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0724-find-pivot-index) |
 | [0735-asteroid-collision](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0735-asteroid-collision) |
+| [0994-rotting-oranges](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1207-unique-number-of-occurrences](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
@@ -291,5 +292,10 @@ Goal: 1 problem every day.
 ## Breadth-First Search
 |  |
 | ------- |
+| [0994-rotting-oranges](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0994-rotting-oranges) |
 | [1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1466-reorder-routes-to-make-all-paths-lead-to-the-city-zero) |
+## Matrix
+|  |
+| ------- |
+| [0994-rotting-oranges](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
