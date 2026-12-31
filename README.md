@@ -24,6 +24,7 @@ Goal: 1 problem every day.
 | [0412-fizz-buzz](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [2235-add-two-integers](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2413-smallest-even-multiple) |
+| [2469-convert-the-temperature](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2469-convert-the-temperature) |
 ## String
 |  |
 | ------- |
