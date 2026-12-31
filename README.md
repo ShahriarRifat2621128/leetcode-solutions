@@ -88,6 +88,7 @@ Goal: 1 problem every day.
 | [0605-can-place-flowers](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0704-binary-search) |
+| [1004-max-consecutive-ones-iii](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2053-kth-distinct-string-in-an-array) |
@@ -108,6 +109,7 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0704-binary-search](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0704-binary-search) |
+| [1004-max-consecutive-ones-iii](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 ## Two Pointers
 |  |
 | ------- |
@@ -214,6 +216,7 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0238-product-of-array-except-self](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
+| [1004-max-consecutive-ones-iii](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -222,5 +225,6 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
+| [1004-max-consecutive-ones-iii](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 <!---LeetCode Topics End-->
