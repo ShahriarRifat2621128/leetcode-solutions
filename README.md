@@ -265,4 +265,16 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0933-number-of-recent-calls) |
+## Tree
+|  |
+| ------- |
+| [0872-leaf-similar-trees](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0872-leaf-similar-trees) |
+## Depth-First Search
+|  |
+| ------- |
+| [0872-leaf-similar-trees](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0872-leaf-similar-trees) |
+## Binary Tree
+|  |
+| ------- |
+| [0872-leaf-similar-trees](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0872-leaf-similar-trees) |
 <!---LeetCode Topics End-->
