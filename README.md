@@ -23,6 +23,7 @@ Goal: 1 problem every day.
 | [0070-climbing-stairs](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0412-fizz-buzz](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [2235-add-two-integers](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2235-add-two-integers) |
+| [2413-smallest-even-multiple](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2413-smallest-even-multiple) |
 ## String
 |  |
 | ------- |
@@ -152,4 +153,8 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1791-find-center-of-star-graph) |
+## Number Theory
+|  |
+| ------- |
+| [2413-smallest-even-multiple](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2413-smallest-even-multiple) |
 <!---LeetCode Topics End-->
