@@ -29,6 +29,7 @@ Goal: 1 problem every day.
 | [2769-find-the-maximum-achievable-number](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2769-find-the-maximum-achievable-number) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3099-harshad-number](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/3099-harshad-number) |
+| [3370-smallest-number-with-all-set-bits](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/3370-smallest-number-with-all-set-bits) |
 ## String
 |  |
 | ------- |
@@ -98,6 +99,7 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0136-single-number](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0136-single-number) |
+| [3370-smallest-number-with-all-set-bits](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/3370-smallest-number-with-all-set-bits) |
 ## Divide and Conquer
 |  |
 | ------- |
