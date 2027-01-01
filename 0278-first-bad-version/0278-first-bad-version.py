@@ -1,0 +1,1 @@
+exec("class Solution:\n def firstBadVersion(self,n):\n  lo,hi=1,n\n  while lo<hi:\n   mid=(lo+hi)//2\n   hi,lo=(mid,lo) if isBadVersion(mid) else (hi,mid+1)\n  return lo")
