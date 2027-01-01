@@ -133,6 +133,7 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0162-find-peak-element](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1004-max-consecutive-ones-iii) |
@@ -314,6 +315,7 @@ Goal: 1 problem every day.
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0374-guess-number-higher-or-lower) |
 ## Backtracking
 |  |
