@@ -100,6 +100,7 @@ Goal: 1 problem every day.
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0134-gas-station) |
+| [0135-candy](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0162-find-peak-element) |
 | [0189-rotate-array](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0189-rotate-array) |
@@ -266,6 +267,7 @@ Goal: 1 problem every day.
 | [0055-jump-game](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0134-gas-station) |
+| [0135-candy](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0135-candy) |
 | [0334-increasing-triplet-subsequence](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0605-can-place-flowers) |
 ## Prefix Sum
