@@ -58,6 +58,7 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0020-valid-parentheses) |
+| [0042-trapping-rain-water](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0735-asteroid-collision](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0735-asteroid-collision) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2390-removing-stars-from-a-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2390-removing-stars-from-a-string) |
@@ -93,6 +94,7 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0011-container-with-most-water) |
+| [0042-trapping-rain-water](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0055-jump-game) |
@@ -137,6 +139,7 @@ Goal: 1 problem every day.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0055-jump-game) |
@@ -157,6 +160,7 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0011-container-with-most-water) |
+| [0042-trapping-rain-water](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0189-rotate-array) |
@@ -354,4 +358,8 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0380-insert-delete-getrandom-o1) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0042-trapping-rain-water](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 <!---LeetCode Topics End-->
