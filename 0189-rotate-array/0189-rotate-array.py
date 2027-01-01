@@ -1,0 +1,1 @@
+exec("class Solution:\n def rotate(self,nums,k):\n  k%=len(nums)\n  if k: nums[:]=nums[-k:]+nums[:-k]")
