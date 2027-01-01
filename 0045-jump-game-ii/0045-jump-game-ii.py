@@ -1,0 +1,1 @@
+exec("class Solution:\n def jump(self,nums):\n  j=e=f=0\n  for i,x in enumerate(nums[:-1]):\n   f=max(f,i+x)\n   if i==e: j+=1; e=f\n  return j")
