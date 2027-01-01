@@ -103,6 +103,7 @@ Goal: 1 problem every day.
 | [0216-combination-sum-iii](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
+| [0274-h-index](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0274-h-index) |
 | [0283-move-zeroes](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0334-increasing-triplet-subsequence](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0334-increasing-triplet-subsequence) |
 | [0605-can-place-flowers](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0605-can-place-flowers) |
@@ -125,6 +126,7 @@ Goal: 1 problem every day.
 | ------- |
 | [0217-contains-duplicate](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0242-valid-anagram) |
+| [0274-h-index](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0274-h-index) |
 | [1657-determine-if-two-strings-are-close](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Dynamic Programming
@@ -336,4 +338,8 @@ Goal: 1 problem every day.
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0216-combination-sum-iii](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0216-combination-sum-iii) |
+## Counting Sort
+|  |
+| ------- |
+| [0274-h-index](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0274-h-index) |
 <!---LeetCode Topics End-->
