@@ -1,0 +1,1 @@
+exec("class Solution:\n def removeDuplicates(self,nums):\n  k=0\n  for x in nums:\n   if k<2 or x!=nums[k-2]: nums[k]=x; k+=1\n  return k")
