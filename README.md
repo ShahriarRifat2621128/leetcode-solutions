@@ -21,6 +21,7 @@ Goal: 1 problem every day.
 | [0009-palindrome-number](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0070-climbing-stairs) |
+| [0189-rotate-array](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0412-fizz-buzz](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [2235-add-two-integers](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2235-add-two-integers) |
@@ -95,6 +96,7 @@ Goal: 1 problem every day.
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0162-find-peak-element) |
+| [0189-rotate-array](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0216-combination-sum-iii](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0216-combination-sum-iii) |
 | [0217-contains-duplicate](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0238-product-of-array-except-self) |
@@ -144,6 +146,7 @@ Goal: 1 problem every day.
 | [0011-container-with-most-water](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0151-reverse-words-in-a-string) |
+| [0189-rotate-array](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0345-reverse-vowels-of-a-string) |
