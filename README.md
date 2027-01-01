@@ -22,6 +22,7 @@ Goal: 1 problem every day.
 | [0013-roman-to-integer](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0070-climbing-stairs](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0189-rotate-array) |
+| [0380-insert-delete-getrandom-o1](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0412-fizz-buzz](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0412-fizz-buzz) |
 | [1071-greatest-common-divisor-of-strings](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1071-greatest-common-divisor-of-strings) |
 | [2235-add-two-integers](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/2235-add-two-integers) |
@@ -71,6 +72,7 @@ Goal: 1 problem every day.
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0217-contains-duplicate](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0242-valid-anagram) |
+| [0380-insert-delete-getrandom-o1](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [1207-unique-number-of-occurrences](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1657-determine-if-two-strings-are-close](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/1679-max-number-of-k-sum-pairs) |
@@ -106,6 +108,7 @@ Goal: 1 problem every day.
 | [0274-h-index](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0274-h-index) |
 | [0283-move-zeroes](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0283-move-zeroes) |
 | [0334-increasing-triplet-subsequence](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0334-increasing-triplet-subsequence) |
+| [0380-insert-delete-getrandom-o1](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0605-can-place-flowers](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0704-binary-search](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0704-binary-search) |
@@ -284,6 +287,7 @@ Goal: 1 problem every day.
 ## Design
 |  |
 | ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0380-insert-delete-getrandom-o1) |
 | [0933-number-of-recent-calls](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0933-number-of-recent-calls) |
 ## Queue
 |  |
@@ -342,4 +346,8 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0274-h-index](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0274-h-index) |
+## Randomized
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0380-insert-delete-getrandom-o1) |
 <!---LeetCode Topics End-->
