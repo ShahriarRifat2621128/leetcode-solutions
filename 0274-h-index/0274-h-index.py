@@ -1,0 +1,1 @@
+exec("class Solution:\n def hIndex(self,c):\n  c.sort(reverse=True)\n  return sum(x>i for i,x in enumerate(c))")
