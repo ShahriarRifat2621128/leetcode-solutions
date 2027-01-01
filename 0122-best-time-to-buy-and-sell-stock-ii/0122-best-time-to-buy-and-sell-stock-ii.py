@@ -1,0 +1,1 @@
+exec("class Solution:\n def maxProfit(self,prices):\n  return sum(max(0,b-a) for a,b in zip(prices,prices[1:]))")
