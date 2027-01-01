@@ -91,6 +91,7 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0055-jump-game) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
@@ -129,6 +130,7 @@ Goal: 1 problem every day.
 ## Dynamic Programming
 |  |
 | ------- |
+| [0045-jump-game-ii](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0045-jump-game-ii) |
 | [0053-maximum-subarray](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0070-climbing-stairs) |
@@ -254,6 +256,7 @@ Goal: 1 problem every day.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0011-container-with-most-water) |
+| [0045-jump-game-ii](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0334-increasing-triplet-subsequence](https://github.com/ShahriarRifat2621128/leetcode-solutions/tree/master/0334-increasing-triplet-subsequence) |
