@@ -1,0 +1,1 @@
+exec("class Solution:\n def canJump(self,nums):\n  r=0\n  for i,x in enumerate(nums):\n   if i>r: return False\n   r=max(r,i+x)\n  return True")
