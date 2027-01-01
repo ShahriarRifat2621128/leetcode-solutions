@@ -1,0 +1,1 @@
+exec("class Solution:\n def canCompleteCircuit(self,gas,cost):\n  if sum(gas)<sum(cost): return -1\n  s=t=0\n  for i,(g,c) in enumerate(zip(gas,cost)):\n   t+=g-c\n   if t<0: s=i+1; t=0\n  return s")
